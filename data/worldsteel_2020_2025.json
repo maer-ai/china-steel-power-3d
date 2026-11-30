@@ -1,0 +1,24 @@
+{
+  "_说明": "worldsteel（世界钢铁协会）粗钢产量，单位百万吨（Mt）。用于替换 OWID/USGS 序列中 2020 年起的取整概数，并补上 2025 年。每年取能查到的最新修订值（年鉴次年会修订上一年）。2026-11-06 手工录入，出处见 sources。",
+  "unit": "百万吨",
+  "countries": {
+    "China":         {"2020": 1064.7, "2021": 1035.2, "2022": 1019.1, "2023": 1028.9, "2024": 1005.1, "2025": 960.8},
+    "India":         {"2020": 100.3,  "2021": 118.2,  "2022": 125.4,  "2023": 140.8,  "2024": 149.4,  "2025": 164.9},
+    "Japan":         {"2020": 83.2,   "2021": 96.3,   "2022": 89.2,   "2023": 87.0,   "2024": 84.0,   "2025": 80.7},
+    "United States": {"2020": 72.7,   "2021": 85.8,   "2022": 80.5,   "2023": 81.4,   "2024": 79.5,   "2025": 81.9},
+    "Russia":        {"2020": 71.6,   "2021": 77.0,   "2022": 71.7,   "2023": 76.0,   "2024": 71.0,   "2025": 67.9},
+    "South Korea":   {"2020": 67.1,   "2021": 70.4,   "2022": 65.8,   "2023": 66.7,   "2024": 63.6,   "2025": 62.2},
+    "Germany":       {"2020": 35.7,   "2021": 40.2,   "2022": 36.9,   "2023": 35.4,   "2024": 37.3,   "2025": 34.1},
+    "Brazil":        {"2020": 31.4,   "2021": 36.1,   "2022": 34.1,   "2023": 32.0,   "2024": 33.9,   "2025": 33.4}
+  },
+  "world": {"2020": 1883, "2021": 1963, "2022": 1889, "2023": 1904, "2024": 1887, "2025": 1849},
+  "sources": {
+    "2020": "World Steel in Figures 2022（Major steel-producing countries 2021 and 2020，2020 列）https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2022-1.pdf",
+    "2021": "World Steel in Figures 2023（2022 and 2021，2021 列）https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2023-4.pdf",
+    "2022": "World Steel in Figures 2024（2023 and 2022，2022 列）https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2024",
+    "2023": "World Steel in Figures 2025（2024 and 2023，2023 列）https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2025",
+    "2024": "World Steel in Figures 2026（2025 and 2024，2024 列，2026-06-08 定稿）https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026",
+    "2025": "World Steel in Figures 2026（2025 列）同上",
+    "world": "World Steel in Figures 2026 的「World crude steel production 1950 to 2025」图，统一一个修订版本的整数值"
+  }
+}

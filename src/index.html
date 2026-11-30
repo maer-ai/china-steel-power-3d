@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>钢与电 · 中国与世界 1992—2025（3D 数据动画）</title>
+  <!--STYLE-->
+</head>
+<body>
+  <!-- 3D 画布容器 -->
+  <div id="app"></div>
+
+  <!-- 顶部：标题 + 大年份 -->
+  <header class="hud-top">
+    <div class="brand">
+      <div class="brand__title">钢与电</div>
+      <div class="brand__sub">中国 vs 世界主要国家 · 粗钢产量 &amp; 发电量</div>
+    </div>
+    <div id="year-display" class="year-display">1992</div>
+  </header>
+
+  <!-- 右侧：中国占全球比重 -->
+  <aside class="share-panel">
+    <div class="share-panel__title">🇨🇳 中国占全球比重</div>
+    <div class="share-row steel">
+      <div class="share-row__head"><span>⚙️ 粗钢</span><span id="share-steel-text">0%</span></div>
+      <div class="share-row__track"><div id="share-steel-fill" class="share-row__fill"></div></div>
+      <div class="share-row__ratio">是美国的 <b id="ratio-steel">-</b></div>
+    </div>
+    <div class="share-row power">
+      <div class="share-row__head"><span>⚡ 发电</span><span id="share-power-text">0%</span></div>
+      <div class="share-row__track"><div id="share-power-fill" class="share-row__fill"></div></div>
+      <div class="share-row__ratio">是美国的 <b id="ratio-power">-</b></div>
+    </div>
+  </aside>
+
+  <!-- 中部：里程碑字幕 -->
+  <div id="toast-stack" class="toast-stack"></div>
+
+  <!-- 底部：控制条 + 时间轴 -->
+  <footer class="hud-bottom">
+    <div class="controls">
+      <button id="btn-play" class="btn">▶ 播放</button>
+      <button id="btn-restart" class="btn">↺ 重播</button>
+      <button id="btn-speed" class="btn">⏩ 1x</button>
+      <button id="btn-mute" class="btn">🔊 声音</button>
+      <span class="hint">空格 暂停 · R 重播 · S 变速 · M 静音 · 鼠标拖拽可自由旋转视角</span>
+    </div>
+    <div class="timeline-wrap">
+      <span class="timeline-edge">1992</span>
+      <div id="timeline" class="timeline">
+        <div id="timeline-fill" class="timeline__fill"></div>
+        <div id="timeline-markers" class="timeline__markers"></div>
+      </div>
+      <span class="timeline-edge">2025</span>
+    </div>
+    <div class="source">
+      数据：粗钢产量 —— 1992—2019 USGS / 英国地质调查局 BGS（经 Our World in Data 整理），2020—2025 世界钢铁协会 worldsteel；发电量 —— Ember / Energy Institute《世界能源统计年鉴》（经 Our World in Data 整理）
+    </div>
+  </footer>
+
+  <!-- 开场页 -->
+  <section id="intro-overlay" class="overlay">
+    <div class="overlay__card">
+      <div class="overlay__eyebrow">3D DATA STORY · 1992 — 2025</div>
+      <h1 class="overlay__title">钢 与 电</h1>
+      <p class="overlay__desc">三十四年间，中国的粗钢产量与发电量<br />如何从"追赶者"变成"压倒性的第一"？</p>
+      <div class="overlay__legend">
+        <span class="legend steel">⚙️ 左：粗钢产量</span>
+        <span class="legend power">⚡ 右：发电量</span>
+      </div>
+      <button id="btn-start" class="btn btn--primary">▶ 开始播放（建议打开声音）</button>
+    </div>
+  </section>
+
+  <!-- 片尾总结页 -->
+  <section id="end-overlay" class="overlay overlay--end is-hidden">
+    <div class="overlay__card">
+      <div class="overlay__eyebrow">2025 · 结果</div>
+      <div id="end-summary" class="end-summary"></div>
+      <button id="btn-replay" class="btn btn--primary">↺ 再看一遍</button>
+    </div>
+  </section>
+
+  <!--SCRIPT-->
+</body>
+</html>
